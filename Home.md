@@ -1,1 +1,1 @@
-Welcome to the slacker wiki!
+Welcome to the Slacker wiki!
