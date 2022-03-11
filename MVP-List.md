@@ -29,6 +29,8 @@ Slacker, a Slack clone, is a workplace messaging application that allows users t
 
 ## Bonus
 ### **8. Workspaces**
+* Users can create and destroy workspaces they own
+* Workspace owners can add users to the workspace and remove users from the workspace.
 * Users can join multiple workspaces
 
 ### **9. Search Messages**
