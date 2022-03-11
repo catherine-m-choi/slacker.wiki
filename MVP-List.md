@@ -29,6 +29,8 @@ Slacker, a Slack clone, is a workplace messaging application that allows users t
 
 ## Bonus
 ### **8. Workspaces**
+* Users can join multiple workspaces
+
 ### **9. Search Messages**
 ### **10. Attachments**
 ### **11. Giphy api for messages**
