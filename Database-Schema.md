@@ -95,7 +95,7 @@ _Need to work on defining the relationship with profiles: user has one profile p
 ### `reactions`
 | Column Name  | Data Type | Details               |
 |--------------|-----------|-----------------------|
-| reactions_id | integer   | not null, primary key |
+| id           | integer   | not null, primary key |
 | message_id   | integer   | not null, foreign key |
 | user_id      | integer   | not null, foreign key |
 | name         | string    | not null              |
