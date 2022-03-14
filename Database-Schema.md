@@ -15,6 +15,21 @@ _Need to work on defining the relationship with profiles: user has one profile p
 * `has_many :profiles`
 * `has_many :workspaces, through: :profiles`
 
+### `workspace`
+| Column Name | Data Type | Details                        |
+|-------------|:---------:|--------------------------------|
+| `id`          |  integer  | not null, primary key          |
+| `owner_id`    |  integer  | not null, indexed, foreign key |
+| `name`        |   string  | not null, indexed              |
+| `created_at`  |  datetime | not null                       |
+| `updated_at`  |  datetime | not null                       |
+
+* `owner_id` refers to user who owns workspace.
+* `has_many channels`
+* `has_many :profiles`
+* `has_many :users, through: :profiles`
+
+
 ### `profiles`
 | Column Name         | Data Type | Details                        |
 |---------------------|-----------|--------------------------------|
@@ -33,22 +48,9 @@ _Need to work on defining the relationship with profiles: user has one profile p
 | created_at          | datetime  | not null                       |
 | updated_at          | datetime  | not null                       |
 
+* Profile is the join table/model between user and workspace
 * `belongs_to user`
 * `belongs_to workspace`
-
-### `workspace`
-| Column Name | Data Type | Details                        |
-|-------------|:---------:|--------------------------------|
-| `id`          |  integer  | not null, primary key          |
-| `owner_id`    |  integer  | not null, indexed, foreign key |
-| `name`        |   string  | not null, indexed              |
-| `created_at`  |  datetime | not null                       |
-| `updated_at`  |  datetime | not null                       |
-
-* `owner_id` refers to user who owns workspace.
-* `has_many channels`
-* `has_many :profiles`
-* `has_many :users, through: :profiles`
 
 ### `conversations`
 | Column Name | Data Type | Details               |
