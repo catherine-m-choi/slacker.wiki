@@ -29,13 +29,15 @@ _Need to work on defining the relationship with profiles: user has one profile p
 | status_expiration   | datetime  |                                |
 | profile_picture_url | string    |                                |
 | user_id             | integer   | not null, indexed, foreign key |
+| workspace_id        | integer   | not null, indexed, foreign key |
 | created_at          | datetime  | not null                       |
 | updated_at          | datetime  | not null                       |
 
 _Need to work on defining the relationship with user. Maybe:_
 * `belongs_to user`
-* `validates :id, uniqueness: { scope: :user_id }`
-* `add_index :profiles, [:id, :user_id], unique: true` (Need to double check this works)
+* `belongs_to workspace`
+* `validates :user_id, uniqueness: { scope: :workspace_id }`
+* `add_index :profiles, [:user_id, :workspace_id], unique: true` (Need to double check this works)
 
 ### `workspace`
 | Column Name | Data Type | Details                        |
