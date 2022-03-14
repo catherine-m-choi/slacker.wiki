@@ -11,7 +11,7 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-* Need to work on defining the relationship with profiles: user has one profile per workspace? multiple profiles if multiple workspaces
+* Need to work on defining the relationship with profiles: user has one profile per workspace. If they have multiple workspaces, they have multiple profiles, one for each workspace.
 * `has_and_belongs_to_many workspaces`
 
 ### `profiles`
