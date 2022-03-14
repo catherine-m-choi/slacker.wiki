@@ -11,7 +11,8 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-* Need to work on defining the relationship with profiles: user has one profile per workspace. If they have multiple workspaces, they have multiple profiles, one for each workspace.
+_Need to work on defining the relationship with profiles: user has one profile per workspace. If they have multiple workspaces, they have multiple profiles, one for each workspace. Maybe:_
+* `has_many profiles` and profiles would then have a validation scoped to user_id
 * `has_and_belongs_to_many workspaces`
 
 ### `profiles`
@@ -30,7 +31,10 @@
 | `created_at`          | datetime  | not null              |
 | `updated_at`          | datetime  | not null              |
 
-* Need to work on defining the relationship with user
+_Need to work on defining the relationship with user. Maybe:_
+* `belongs_to user`
+* `validates :id, uniqueness: { scope: :user_id }`
+* `add_index :profiles, [:id, :user_id], unique: true` (Need to double check this works)
 
 ### `workspace`
 | Column Name | Data Type | Details                        |
