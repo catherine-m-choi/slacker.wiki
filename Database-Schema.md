@@ -83,18 +83,21 @@ _Need to work on defining the relationship with profiles: user has one profile p
 * `has_many :messages, as: :messageable`
 
 ### `messages`
-| Column Name      | Data Type | Details                        |
-|------------------|-----------|--------------------------------|
-| id               | integer   | not null, primary key          |
-| user_id          | integer   | not null, indexed, foreign key |
-| body             | text      | not null                       |
-| messageable_id   | integer   | not null, indexed, foreign key |
-| messageable_type | string    | not null, indexed              |
-| created_at       | datetime  | not null                       |
-| updated_at       | datetime  | not null                       |
+| Column Name       | Data Type | Details                        |
+|-------------------|-----------|--------------------------------|
+| id                | integer   | not null, primary key          |
+| user_id           | integer   | not null, indexed, foreign key |
+| body              | text      | not null                       |
+| messageable_id    | integer   | not null, indexed, foreign key |
+| messageable_type  | string    | not null, indexed              |
+| parent_message_id | integer   | indexed                        |
+| created_at        | datetime  | not null                       |
+| updated_at        | datetime  | not null                       |
 
 * channels and conversations are messageable
 * `has_many reactions`
+* `has_many :child_messages, class_name: 'Message', foreign_key: :parent_message_id`
+* `belongs_to :parent_message, class_name: 'Message', foreign_key: :parent_message_id, `optional: true"
 
 ### `reactions`
 | Column Name  | Data Type | Details               |
