@@ -49,6 +49,8 @@ _Need to work on defining the relationship with profiles: user has one profile p
 | updated_at          | datetime  | not null                       |
 
 * Profile is the join table/model between user and workspace
+* Database-level constraint: `add_index :profiles, [ :user_id, :workspace_id ], :unique => true`
+* Model-level constraint: `validates_uniqueness_of :workspace_id, :scope => :user_id, :message => "can not have a duplicate workspace/user combination"`
 * `belongs_to user`
 * `belongs_to workspace`
 
