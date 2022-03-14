@@ -97,7 +97,7 @@ _Need to work on defining the relationship with profiles: user has one profile p
 * channels and conversations are messageable
 * `has_many reactions`
 * `has_many :child_messages, class_name: 'Message', foreign_key: :parent_message_id`
-* `belongs_to :parent_message, class_name: 'Message', foreign_key: :parent_message_id, `optional: true"
+* `belongs_to :parent_message, class_name: 'Message', foreign_key: :parent_message_id, optional: true`
 
 ### `reactions`
 | Column Name  | Data Type | Details               |
