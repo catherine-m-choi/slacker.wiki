@@ -15,7 +15,7 @@ _Need to work on defining the relationship with profiles: user has one profile p
 * `has_many :profiles`
 * `has_many :workspaces, through: :profiles`
 
-### `workspace`
+### `workspaces`
 | Column Name | Data Type | Details                        |
 |-------------|:---------:|--------------------------------|
 | `id`          |  integer  | not null, primary key          |
