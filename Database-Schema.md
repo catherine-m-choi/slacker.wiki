@@ -12,8 +12,8 @@
 | `updated_at`      | datetime  | not null                  |
 
 _Need to work on defining the relationship with profiles: user has one profile per workspace. If they have multiple workspaces, they have multiple profiles, one for each workspace. Maybe:_
-* `has_many profiles` and profiles would then have a validation scoped to user_id
-* `has_and_belongs_to_many workspaces`
+* `has_many :profiles`
+* `has_many :workspaces, through: :profiles`
 
 ### `profiles`
 | Column Name         | Data Type | Details                        |
@@ -33,11 +33,8 @@ _Need to work on defining the relationship with profiles: user has one profile p
 | created_at          | datetime  | not null                       |
 | updated_at          | datetime  | not null                       |
 
-_Need to work on defining the relationship with user. Maybe:_
 * `belongs_to user`
 * `belongs_to workspace`
-* `validates :user_id, uniqueness: { scope: :workspace_id }`
-* `add_index :profiles, [:user_id, :workspace_id], unique: true` (Need to double check this works)
 
 ### `workspace`
 | Column Name | Data Type | Details                        |
@@ -50,7 +47,8 @@ _Need to work on defining the relationship with user. Maybe:_
 
 * `owner_id` refers to user who owns workspace.
 * `has_many channels`
-* `has_and_belongs_to_many users`
+* `has_many :profiles`
+* `has_many :users, through: :profiles`
 
 ### `conversations`
 | Column Name | Data Type | Details               |
@@ -93,14 +91,6 @@ _Need to work on defining the relationship with user. Maybe:_
 
 * channels and conversations are messageable
 * `has_many reactions`
-
-### `user_workspace_join`
-| Column Name  | Data Type | Details                        |
-|--------------|-----------|--------------------------------|
-| user_id      | integer   | not null, indexed, foreign key |
-| workspace_id | integer   | not null, indexed, foreign key |
-| created_at   | datetime  | not null                       |
-| updated_at   | datetime  | not null                       |
 
 ### `reactions`
 | Column Name  | Data Type | Details               |
