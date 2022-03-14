@@ -16,20 +16,21 @@ _Need to work on defining the relationship with profiles: user has one profile p
 * `has_and_belongs_to_many workspaces`
 
 ### `profiles`
-| Column Name         | Data Type | Details               |
-|---------------------|-----------|-----------------------|
-| `id`                  | integer   | not null, primary key |
-| `title`               | string    |                       |
-| `phone`               | string    |                       |
-| `skype`               | string    |                       |
-| `real_name`           | string    | not null              |
-| `display_name`        | string    | not null              |
-| `status_text`         | string    |                       |
-| `status_emoji`        | string    |                       |
-| `status_expiration`   | datetime  |                       |
-| `profile_picture_url` | string    |                       |
-| `created_at`          | datetime  | not null              |
-| `updated_at`          | datetime  | not null              |
+| Column Name         | Data Type | Details                        |
+|---------------------|-----------|--------------------------------|
+| id                  | integer   | not null, primary key          |
+| title               | string    |                                |
+| phone               | string    |                                |
+| skype               | string    |                                |
+| real_name           | string    | not null                       |
+| display_name        | string    | not null                       |
+| status_text         | string    |                                |
+| status_emoji        | string    |                                |
+| status_expiration   | datetime  |                                |
+| profile_picture_url | string    |                                |
+| user_id             | integer   | not null, indexed, foreign key |
+| created_at          | datetime  | not null                       |
+| updated_at          | datetime  | not null                       |
 
 _Need to work on defining the relationship with user. Maybe:_
 * `belongs_to user`
