@@ -4,20 +4,7 @@
     users: {
       1: {
         id: 1,
-        username: "flat_pancake",       
-      },
-      2: {
-        id: 2,
-        username: "hungry_cat",
-      },
-      3: {
-        id: 3,
-        username: "leo_dragon",
-      }
-    },
-    profiles: {
-      1: {
-        id: 1,
+        username: "flat_pancake",
         title: "Data Analyst",
         phone: "718-123-4567",
         skype: null,
@@ -27,11 +14,10 @@
         statusEmoji: null,
         statusExpiration: null,
         profilePictureUrl: null, 
-        userId: 1,
-        workspaceId: 1
       },
       2: {
         id: 2,
+        username: "hungry_cat",
         title: "Software Engineer",
         phone: "718-123-4567",
         skype: null,
@@ -41,10 +27,10 @@
         statusEmoji: null,
         statusExpiration: null,
         profilePictureUrl: null, 
-        userId: 1,
-        workspaceId: 2
       },
       3: {
+        id: 3,
+        username: "leo_dragon",
         id: 3,
         title: "Accountant",
         phone: null,
@@ -55,54 +41,23 @@
         statusEmoji: null,
         statusExpiration: null,
         profilePictureUrl: null, 
-        userId: 2,
-        workspaceId: 2
-      },
-      4: {
-        id: 4,
-        title: "Operations Manager",
-        phone: "646-321-7654",
-        skype: null,
-        realName: "Jonathan Lee",
-        displayName: "Jon L",
-        statusText: "In a meeting",
-        statusEmoji: null,
-        statusExpiration: null,
-        profilePictureUrl: null, 
-        userId: 3,
-        workspaceId: 1
-      }
-    },
-    workspace: {
-      1: {
-        id: 1,
-        ownerId: 1,
-        name: "WhichApp"
-      },
-      2: {
-        id: 2,
-        ownerId: 2,
-        name: "Faceblock"
       }
     },
     channels: {
       1: {
         id: 1,
-        workspaceId: 1,
         name: "general",
         topic: "General discussion",
         purpose: null
       },
       2: {
         id: 2,
-        workspaceId: 2,
         name: "Accounting",
         topic: null,
         purpose: null
       },
       3: {
         id: 2,
-        workspaceId: 2,
         name: "Ideas",
         topic: "Thinking of new strategies for upcoming financial year",
         purpose: "Discussing and brainstorming"
