@@ -33,20 +33,20 @@ _Need to work on defining the relationship with profiles: user has one profile p
 ### `profiles`
 | Column Name         | Data Type | Details                        |
 |---------------------|-----------|--------------------------------|
-| id                  | integer   | not null, primary key          |
-| title               | string    |                                |
-| phone               | string    |                                |
-| skype               | string    |                                |
-| real_name           | string    | not null                       |
-| display_name        | string    | not null                       |
-| status_text         | string    |                                |
-| status_emoji        | string    |                                |
-| status_expiration   | datetime  |                                |
-| profile_picture_url | string    |                                |
-| user_id             | integer   | not null, indexed, foreign key |
-| workspace_id        | integer   | not null, indexed, foreign key |
-| created_at          | datetime  | not null                       |
-| updated_at          | datetime  | not null                       |
+| `id`                  | integer   | not null, primary key          |
+| `title`               | string    |                                |
+| `phone`               | string    |                                |
+| `skype`               | string    |                                |
+| `real_name`           | string    | not null                       |
+| `display_name`        | string    | not null                       |
+| `status_text`         | string    |                                |
+| `status_emoji`        | string    |                                |
+| `status_expiration`   | datetime  |                                |
+| `profile_picture_url` | string    |                                |
+| `user_id`             | integer   | not null, indexed, foreign key |
+| `workspace_id`        | integer   | not null, indexed, foreign key |
+| `created_at`          | datetime  | not null                       |
+| `updated_at`          | datetime  | not null                       |
 
 * Profile is the join table/model between user and workspace
 * Database-level constraint: `add_index :profiles, [ :user_id, :workspace_id ], :unique => true`
@@ -57,12 +57,12 @@ _Need to work on defining the relationship with profiles: user has one profile p
 ### `conversations`
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| name        | string    |                       |
-| topic       | string    |                       |
-| purpose     | string    |                       |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+| `id`          | integer   | not null, primary key |
+| `name`        | string    |                       |
+| `topic`       | string    |                       |
+| `purpose`     | string    |                       |
+| `created_at`  | datetime  | not null              |
+| `updated_at`  | datetime  | not null              |
 
 * `has_many users`
 * `conversation has_many :messages, as: :messageable`
@@ -85,14 +85,14 @@ _Need to work on defining the relationship with profiles: user has one profile p
 ### `messages`
 | Column Name       | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
-| id                | integer   | not null, primary key          |
-| user_id           | integer   | not null, indexed, foreign key |
-| body              | text      | not null                       |
-| messageable_id    | integer   | not null, indexed, foreign key |
-| messageable_type  | string    | not null, indexed              |
-| parent_message_id | integer   | indexed                        |
-| created_at        | datetime  | not null                       |
-| updated_at        | datetime  | not null                       |
+| `id`                | integer   | not null, primary key          |
+| `user_id`           | integer   | not null, indexed, foreign key |
+| `body`              | text      | not null                       |
+| `messageable_id`    | integer   | not null, indexed, foreign key |
+| `messageable_type`  | string    | not null, indexed              |
+| `parent_message_id` | integer   | indexed                        |
+| `created_at`        | datetime  | not null                       |
+| `updated_at`        | datetime  | not null                       |
 
 * channels and conversations are messageable
 * `has_many reactions`
@@ -102,12 +102,12 @@ _Need to work on defining the relationship with profiles: user has one profile p
 ### `reactions`
 | Column Name  | Data Type | Details               |
 |--------------|-----------|-----------------------|
-| id           | integer   | not null, primary key |
-| message_id   | integer   | not null, foreign key |
-| user_id      | integer   | not null, foreign key |
-| name         | string    | not null              |
-| created_at   | datetime  | not null              |
-| updated_at   | datetime  | not null              |
+| `id`           | integer   | not null, primary key |
+| `message_id`   | integer   | not null, foreign key |
+| `user_id`      | integer   | not null, foreign key |
+| `name`         | string    | not null              |
+| `created_at`   | datetime  | not null              |
+| `updated_at`   | datetime  | not null              |
 
 * `belongs_to message`
 * `name` refers to name of the reaction, ie astonished, facepalm, etc
