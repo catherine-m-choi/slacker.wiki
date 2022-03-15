@@ -1,6 +1,3 @@
-
-
-
 ```js
 {
   entities: {
@@ -123,49 +120,114 @@
         name: "Accounting team",
         topic: null,
         purpose: null
+      },
+      3: {
+        id: 3,
+        name: null,
+        topic: null,
+        purpose: null
       }
     },
     messages: {
       1: {
         id: 1,
-        user_id: 1, 
+        userId: 1, 
         body: "Hi, hope you're doing well. Do you happen to have the meeting notes from earlier",
-        messageable_id: 1,
-        messageable_type: "conversation",
+        messageableId: 3,
+        messageableType: "conversation",
+        replyCount: null,
+        replyUsers_count: null,
+        replyUserIds: null,
+        latestReply: null,
+        childMessageIds: null,
+        createdTime: 1647307321.9, 
+        updatedTime: 1647307321.9
       },
       2: {
         id: 2,
-        user_id: 2, 
+        userId: 2, 
         body: "Hi, I'm doing well. Sure, I'll send that over in a few",
-        messageable_id: 2,
-        messageable_type: "conversation",
+        messageableId: 3,
+        messageableType: "conversation",
+        replyCount: null,
+        replyUsers_count: null,
+        replyUserIds: null,
+        latestReply: null,
+        childMessageIds: null,
+        createdTime: 1647307830.1, 
+        updatedTime: 1647307830.1
       },
       3: {
         id: 3,
-        user_id: 1, 
+        userId: 1, 
         body: "Great, thanks so much!",
-        messageable_id: 3,
-        messageable_type: "conversation",
+        messageableId: 3,
+        messageableType: "conversation",
+        replyCount: null,
+        replyUsers_count: null,
+        replyUserIds: null,
+        latestReply: null,
+        childMessageIds: null,
+        createdTime: 1647308123.5, 
+        updatedTime: 1647308123.5
       },
       4: {
         id: 4,
-        user_id: 3, 
-        body: "Hi crew, what do you all have going today?",
-        messageable_id: "channel",
-        messageable_type: 1,
-      }
+        userId: 3, 
+        body: "Hi everyone, what is everyone's agenda for today?",
+        messageableId: 2,
+        messageableType: "channel",
+        parent_message_id: null,
+        replyCount: 2,
+        replyUsers_count: 2,
+        replyUserIds: [2, 3], // max 5 for displaying profile pic avatar
+        latestReply: 1647306927.1,
+        childMessageIds: [5,6],
+        createdTime: 1647306927.1, 
+        updatedTime: 1647306927.1
+      },
+      5: {
+        id: 5,
+        userId: 3, 
+        body: "Going to be in a meeting with some advertisers this morning!",
+        messageableId: 2,
+        messageableType: "channel",
+        parent_message_id: 4,
+        replyCount: null,
+        replyUsers_count: null,
+        replyUserIds: null,
+        latestReply: null,
+        childMessageIds: null,
+        createdTime: 1647307265.7, 
+        updatedTime: 1647307265.7
+      },
+      6: {
+        id: 6,
+        userId: 3, 
+        body: "Working on clearing some JIRA tickets",
+        messageableId: 2,
+        messageableType: "channel",
+        parent_message_id: 4,
+        replyCount: null,
+        replyUsers_count: null,
+        replyUserIds: null,
+        latestReply: null,
+        childMessageIds: null,
+        createdTime: 1647307865.7,
+        updatedTime: 1647307923.2
+      },
     },
     reactions: {
       1: {
         id: 1,
-        message_id: 4,
-        user_id: 2,
+        messageId: 4,
+        userId: 2,
         name: "Excited"
       },
       2: {
         id: 2,
-        message_id: 4,
-        user_id: 3,
+        messageId: 4,
+        userId: 3,
         name: "Happy"
       }
     }
