@@ -3,21 +3,25 @@
 ### `users`
 | Column Name         | Data Type | Details                   |
 |---------------------|-----------|---------------------------|
-| id                  | integer   | not null, primary key     |
-| username            | string    | not null, indexed, unique |
-| email               | string    | not null, indexed, unique |
-| password_digest     | string    | not null                  |
-| session_token       | string    | not null, indexed, unique |
-| title               | string    |                           |
-| phone               | string    |                           |
-| skype               | string    |                           |
-| display_name        | string    |                           |
-| status_text         | string    |                           |
-| status_emoji        | string    |                           |
-| status_expiration   | datetime  |                           |
-| profile_picture_url | string    |                           |
-| created_at          | datetime  | not null                  |
-| updated_at          | datetime  | not null                  |
+| `id`                  | integer   | not null, primary key     |
+| `username`            | string    | not null, indexed, unique |
+| `email`               | string    | not null, indexed, unique |
+| `password_digest`     | string    | not null                  |
+| `session_token`       | string    | not null, indexed, unique |
+| `title`               | string    |                           |
+| `phone`               | string    |                           |
+| `skype`               | string    |                           |
+| `display_name`        | string    |                           |
+| `status_text`         | string    |                           |
+| `status_emoji`        | string    |                           |
+| `status_expiration`   | datetime  |                           |
+| `profile_picture_url` | string    |                           |
+| `created_at`          | datetime  | not null                  |
+| `updated_at`          | datetime  | not null                  |
+
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
 
 ### `conversations`
 | Column Name | Data Type | Details               |
@@ -58,6 +62,10 @@
 | `updated_at`        | datetime  | not null                       |
 
 * channels and conversations are messageable
+* index on `user_id`
+* index on `messageable_id`
+* index on `messageable_type`
+* index on `parent_message_id`
 * `has_many reactions`
 * `has_many :child_messages, class_name: 'Message', foreign_key: :parent_message_id`
 * `belongs_to :parent_message, class_name: 'Message', foreign_key: :parent_message_id, optional: true`
