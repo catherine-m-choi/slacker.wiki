@@ -90,10 +90,6 @@
         body: "Hi, hope you're doing well. Do you happen to have the meeting notes from earlier",
         messageableId: 3,
         messageableType: "conversation",
-        replyCount: null,
-        replyUsers_count: null,
-        replyUserIds: null,
-        latestReply: null,
         childMessageIds: null,
         createdTime: 1647307321.9, 
         updatedTime: 1647307321.9
@@ -104,10 +100,6 @@
         body: "Hi, I'm doing well. Sure, I'll send that over in a few",
         messageableId: 3,
         messageableType: "conversation",
-        replyCount: null,
-        replyUsers_count: null,
-        replyUserIds: null,
-        latestReply: null,
         childMessageIds: null,
         createdTime: 1647307830.1, 
         updatedTime: 1647307830.1
@@ -118,10 +110,6 @@
         body: "Great, thanks so much!",
         messageableId: 3,
         messageableType: "conversation",
-        replyCount: null,
-        replyUsers_count: null,
-        replyUserIds: null,
-        latestReply: null,
         childMessageIds: null,
         createdTime: 1647308123.5, 
         updatedTime: 1647308123.5
@@ -133,10 +121,6 @@
         messageableId: 2,
         messageableType: "channel",
         parent_message_id: null,
-        replyCount: 2,
-        replyUsers_count: 2,
-        replyUserIds: [2, 3], // max 5 for displaying profile pic avatar
-        latestReply: 1647306927.1,
         childMessageIds: [5,6],
         createdTime: 1647306927.1, 
         updatedTime: 1647306927.1
@@ -148,10 +132,6 @@
         messageableId: 2,
         messageableType: "channel",
         parent_message_id: 4,
-        replyCount: null,
-        replyUsers_count: null,
-        replyUserIds: null,
-        latestReply: null,
         childMessageIds: null,
         createdTime: 1647307265.7, 
         updatedTime: 1647307265.7
@@ -163,10 +143,6 @@
         messageableId: 2,
         messageableType: "channel",
         parent_message_id: 4,
-        replyCount: null,
-        replyUsers_count: null,
-        replyUserIds: null,
-        latestReply: null,
         childMessageIds: null,
         createdTime: 1647307865.7,
         updatedTime: 1647307923.2
