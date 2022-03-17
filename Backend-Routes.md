@@ -19,6 +19,8 @@
 
 **_Not sure if I should get messages in a conversation like this:_**
 * `GET /api/conversations/:id/messages` - returns messages for a conversation
+
+**_Or like this:_**
 * `GET /api/messages` - returns messages (filtered by `params`)
 
 ### `channels `
@@ -30,6 +32,8 @@
 
 **_Same concern as above. Not sure if I should get messages in a channel like this:_**
 * `GET /api/channels/:id/messages` - returns messages for a conversation
+
+**_Or like this:_**
 * `GET /api/messages` - returns messages (filtered by `params`)
 
 ### `messages`
