@@ -21,18 +21,21 @@ Slacker, a Slack clone, is a workplace messaging application that allows users t
 
 ### **5. Direct Message (3/29/2022)**
 * Users send private direct messages with other users in the same workspace.
+* Users can set a conversation topic.
+* Users can delete and edit messages.
 
 ### **6. Group Messages (3/31/2022)**
 * Users send private direct messages with multiple other users in the same workspace.
+* Users can set a conversation topic.
+* Users can delete and edit messages.
 
 ### **7. Production README (4/01/2022)**
 
 ## Bonus
-### **8. Workspaces**
+### **8. Search Messages**
+### **9. Attachments**
+### **10. Giphy api for messages**
+### **11. Workspaces**
 * Users can create and destroy workspaces they own
 * Workspace owners can add users to the workspace and remove users from the workspace.
 * Users can join multiple workspaces
-
-### **9. Search Messages**
-### **10. Attachments**
-### **11. Giphy api for messages**
